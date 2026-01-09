@@ -47,10 +47,10 @@ public class Spielstein {
             Feld currentFeld = brett.getBrett()[currentRow][currentCol];
             
             if (currentFeld.isBoese()) {
-                continue;
+                return;
             }
             if (movesOut()) {
-                continue;
+                return;
             }
 
             char dir = currentFeld.getDirection();
